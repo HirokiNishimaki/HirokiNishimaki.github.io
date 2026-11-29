@@ -41,7 +41,7 @@ export const publicationData: Publication[] = [
     //bibtex: "https://arxiv.org/abs/2409.15476.bib",
     tldr: "A two-stage language-guided localization method that retrieves and reranks geotagged street-view images to estimate user locations in urban environments.",
     imageUrl:"/ral26.png",
-    // projectUrl: "https://3c52a6f9.urbanloc.pages.dev/",
+    projectUrl: "https://urbanloc.pages.dev/",
     // award: "🏆 Best Paper Award",
     // if you have an image in public/images, you can use it like this:
     // imageUrl: "/images/publication-image.jpg"
