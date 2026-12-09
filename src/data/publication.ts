@@ -36,7 +36,7 @@ export const publicationData: Publication[] = [
     conference: "IEEE RA-L (to be presented at ICRA 2027)",
     title: "UrbanLoc: Language-Guided User Localization via Location-Aware Multimodal Retrieval",
     authors: "Hiroki Nishimaki, Kei Katsumata, Jun Piao, Naoki Hosomi, Kentaro Yamada, and Komei Sugiura",
-    // paperUrl: "https://arxiv.org/abs/2409.15476",
+    paperUrl: "https://ieeexplore.ieee.org/document/11829811",
     // codeUrl: "https://github.com/jsmith/scalable-causal-discovery",
     //bibtex: "https://arxiv.org/abs/2409.15476.bib",
     tldr: "A two-stage language-guided localization method that retrieves and reranks geotagged street-view images to estimate user locations in urban environments.",
